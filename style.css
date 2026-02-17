@@ -1,0 +1,19 @@
+#salon {
+  margin-top: 20px;
+}
+
+#head {
+  width: 120px;
+  height: 120px;
+  background: #ffccaa;
+  border-radius: 50%;
+  position: relative;
+  margin-bottom: 10px;
+}
+
+#hair {
+  width: 120px;
+  height: 80px;
+  background: brown;
+  border-radius: 60px 60px 0 0;
+}
